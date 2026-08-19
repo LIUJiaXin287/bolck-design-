@@ -1,0 +1,85 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.10701",
+   "Default View_TopLeft":"-621,444",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port s_axi -pg 1 -lvl 0 -x -10 -y 1010 -defaultsOSRD
+preplace port s_axi1 -pg 1 -lvl 0 -x -10 -y 730 -defaultsOSRD
+preplace port s_axi2 -pg 1 -lvl 0 -x -10 -y 120 -defaultsOSRD
+preplace port s_axi3 -pg 1 -lvl 0 -x -10 -y 20 -defaultsOSRD
+preplace port port-id_tx_core_clk_0 -pg 1 -lvl 0 -x -10 -y 200 -defaultsOSRD
+preplace port port-id_drpclk_0 -pg 1 -lvl 0 -x -10 -y 610 -defaultsOSRD
+preplace port port-id_ACLK_0 -pg 1 -lvl 0 -x -10 -y 160 -defaultsOSRD
+preplace port port-id_txoutclk_1 -pg 1 -lvl 4 -x 1000 -y 1020 -defaultsOSRD
+preplace port port-id_rxoutclk_1 -pg 1 -lvl 4 -x 1000 -y 1040 -defaultsOSRD
+preplace port port-id_rx_core_clk_0 -pg 1 -lvl 0 -x -10 -y 1050 -defaultsOSRD
+preplace port port-id_qpll_refclk -pg 1 -lvl 0 -x -10 -y 1030 -defaultsOSRD
+preplace port port-id_tx_sys_reset -pg 1 -lvl 0 -x -10 -y 750 -defaultsOSRD
+preplace port port-id_tx_sync_0 -pg 1 -lvl 0 -x -10 -y 260 -defaultsOSRD
+preplace port port-id_tx_sysref_0 -pg 1 -lvl 0 -x -10 -y 770 -defaultsOSRD
+preplace port port-id_s_axi_aresetn -pg 1 -lvl 0 -x -10 -y 180 -defaultsOSRD
+preplace port port-id_txoutclk_0 -pg 1 -lvl 4 -x 1000 -y 410 -defaultsOSRD
+preplace port port-id_rxoutclk_0 -pg 1 -lvl 4 -x 1000 -y 430 -defaultsOSRD
+preplace portBus txn_out_1 -pg 1 -lvl 4 -x 1000 -y 1000 -defaultsOSRD
+preplace portBus txp_out_1 -pg 1 -lvl 4 -x 1000 -y 980 -defaultsOSRD
+preplace portBus txp_out_0 -pg 1 -lvl 4 -x 1000 -y 370 -defaultsOSRD
+preplace portBus txn_out_0 -pg 1 -lvl 4 -x 1000 -y 390 -defaultsOSRD
+preplace inst jesd204_phy_0 -pg 1 -lvl 2 -x 570 -y 910 -defaultsOSRD
+preplace inst jesd204c_0 -pg 1 -lvl 1 -x 200 -y 810 -defaultsOSRD
+preplace inst jesd204c_1 -pg 1 -lvl 1 -x 200 -y 200 -defaultsOSRD
+preplace inst jesd204_phy_1 -pg 1 -lvl 2 -x 570 -y 300 -defaultsOSRD
+preplace inst vio_1 -pg 1 -lvl 3 -x 880 -y 650 -defaultsOSRD
+preplace netloc tx_core_clk_0_1 1 0 3 20 990 400 610 NJ
+preplace netloc drpclk_0_1 1 0 2 NJ 610 390
+preplace netloc ACLK_0_1 1 0 2 60 520 360
+preplace netloc jesd204_phy_0_txn_out 1 2 2 NJ 1000 NJ
+preplace netloc jesd204_phy_0_txoutclk 1 2 2 NJ 1020 NJ
+preplace netloc jesd204_phy_0_rxoutclk 1 2 2 NJ 1040 NJ
+preplace netloc jesd204_phy_0_txp_out 1 2 2 NJ 980 NJ
+preplace netloc rx_core_clk_0_1 1 0 2 NJ 1050 370
+preplace netloc qpll_refclk_1 1 0 2 NJ 1030 340
+preplace netloc tx_sys_reset_1 1 0 2 30 1000 350
+preplace netloc tx_sync_0_1 1 0 1 10 260n
+preplace netloc tx_sysref_0_1 1 0 1 50 240n
+preplace netloc jesd204c_0_tx_reset_gt 1 1 1 N 930
+preplace netloc jesd204_phy_0_tx_reset_done 1 0 3 70 1210 NJ 1210 740
+preplace netloc jesd204c_0_tx_aresetn 1 1 1 330 870n
+preplace netloc s_axi_aresetn_1 1 0 1 40 180n
+preplace netloc jesd204_phy_1_txp_out 1 2 2 NJ 370 NJ
+preplace netloc jesd204_phy_1_txn_out 1 2 2 NJ 390 NJ
+preplace netloc jesd204_phy_1_txoutclk 1 2 2 NJ 410 NJ
+preplace netloc jesd204_phy_1_rxoutclk 1 2 2 NJ 430 NJ
+preplace netloc jesd204c_1_tx_aresetn 1 1 1 330 260n
+preplace netloc jesd204_phy_1_tx_reset_done 1 0 3 70 600 NJ 600 740
+preplace netloc jesd204c_1_tx_reset_gt 1 1 1 N 320
+preplace netloc jesd204_phy_1_gt_powergood 1 2 1 750 470n
+preplace netloc jesd204_phy_1_common0_qpll0_lock_out 1 2 1 760 290n
+preplace netloc jesd204_phy_0_common0_qpll0_lock_out 1 2 1 780 690n
+preplace netloc jesd204_phy_0_gt_powergood 1 2 1 770 650n
+preplace netloc Conn9 1 0 2 NJ 1010 380J
+preplace netloc jesd204c_0_gt0_tx 1 1 1 N 690
+preplace netloc jesd204c_0_gt1_tx 1 1 1 N 710
+preplace netloc jesd204c_0_gt3_tx 1 1 1 N 750
+preplace netloc jesd204c_0_gt4_tx 1 1 1 N 770
+preplace netloc jesd204c_0_gt2_tx 1 1 1 N 730
+preplace netloc jesd204c_0_gt6_tx 1 1 1 N 810
+preplace netloc jesd204c_0_gt7_tx 1 1 1 N 830
+preplace netloc jesd204c_0_gt5_tx 1 1 1 N 790
+preplace netloc Conn1 1 0 1 NJ 730
+preplace netloc Conn3 1 0 1 NJ 120
+preplace netloc jesd204c_1_gt5_tx 1 1 1 N 180
+preplace netloc jesd204c_1_gt1_tx 1 1 1 N 100
+preplace netloc jesd204c_1_gt4_tx 1 1 1 N 160
+preplace netloc jesd204c_1_gt3_tx 1 1 1 N 140
+preplace netloc jesd204c_1_gt2_tx 1 1 1 N 120
+preplace netloc jesd204c_1_gt7_tx 1 1 1 N 220
+preplace netloc jesd204c_1_gt0_tx 1 1 1 N 80
+preplace netloc jesd204c_1_gt6_tx 1 1 1 N 200
+preplace netloc Conn2 1 0 2 NJ 20 330J
+levelinfo -pg 1 -10 200 570 880 1000
+pagesize -pg 1 -db -bbox -sgen -160 0 1150 1220
+"
+}
+
